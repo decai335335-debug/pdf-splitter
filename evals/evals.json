@@ -1,0 +1,20 @@
+{
+  "skill_name": "pdf-splitter",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "@D:\\BaiduNetdiskDownload\\类比推理千题册_32分册\\11_类比推理千题册_第130-141页.pdf 分成两等分，放在新的文件夹里",
+      "expected_output": "生成 11_..._1.pdf（第1-6页）和 11_..._2.pdf（第7-12页），保存到 split_output 文件夹，并以表格展示结果"
+    },
+    {
+      "id": 2,
+      "prompt": "@D:\\BaiduNetdiskDownload\\17.申论规范千词册\\申论规范千词册（2027版）.pdf 分成5等分，加数字前缀，放在新文件夹里",
+      "expected_output": "生成 01_申论规范千词册（2027版）.pdf 到 05_申论规范千词册（2027版）.pdf，共5份，74页均分（前4份各15页，最后一份14页），保存到 split_output"
+    },
+    {
+      "id": 3,
+      "prompt": "@D:\\BaiduNetdiskDownload\\类比推理千题册_32分册\\17_类比推理千题册_第202-213页.pdf @D:\\BaiduNetdiskDownload\\类比推理千题册_32分册\\18_类比推理千题册_第214-225页.pdf 同上",
+      "expected_output": "两个PDF各自分成两等分，每个生成 _1.pdf 和 _2.pdf，放入 split_output 文件夹"
+    }
+  ]
+}
